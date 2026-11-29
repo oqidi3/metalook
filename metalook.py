@@ -428,7 +428,7 @@ def main(argv: list[str] | None = None) -> int:
         print()
 
         try:
-            option = input("Seleccione una opción (0-3): ").strip()
+            option = input("Selecciona una opción (0-3): ").strip()
         except (EOFError, KeyboardInterrupt):
             print("\nSaliendo. ¡Adiós!")
             return 0
@@ -442,7 +442,7 @@ def main(argv: list[str] | None = None) -> int:
             elif option == "3":
                 code = phone_info()
             elif option == "0":
-                print("Saliendo del script. ¡Adiós!")
+                print("Saliendo. ¡Adiós!")
                 return 0
             else:
                 print(Colors.red("Opción no válida. Elige 0, 1, 2 o 3."))
@@ -454,7 +454,7 @@ def main(argv: list[str] | None = None) -> int:
         if code not in (0, 1, 130):
             code = 1
         try:
-            input("\nPresione Enter para continuar...")
+            input("\nPulsa Enter para continuar...")
         except (EOFError, KeyboardInterrupt):
             print("\nSaliendo. ¡Adiós!")
             return 0
