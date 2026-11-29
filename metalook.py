@@ -311,24 +311,21 @@ def view_my_ip() -> int:
 # ---------------------------------------------------------------------------
 
 PHONE_TYPES = {
-    0: "Fijo o móvil",
-    1: "Fijo",
-    2: "Móvil",
-    3: "Fijo o móvil",
-    4: "Número gratuito",
-    5: "Tarifa premium",
-    6: "Compartido",
-    7: "VoIP",
-    8: "Personal",
-    9: "Buscapersonas",
-    10: "UAN",
-    11: "Desconocido",
-    12: "Emergencia",
-    13: "Buzón de voz",
-    14: "Línea corta",
-    15: "Estándar",
-    16: "Tarifa premium",
-    17: "Personal",
+    # Valores de phonenumbers.PhoneNumberType (phonenumbers 9.x).
+    # El mapeo anterior estaba desplazado y mostraba el tipo mal
+    # (p. ej. un móvil aparecía como "Fijo").
+    0: "Fijo",
+    1: "Móvil",
+    2: "Fijo o móvil",
+    3: "Número gratuito",
+    4: "Tarifa premium",
+    5: "Costo compartido",
+    6: "VoIP",
+    7: "Personal",
+    8: "Buscapersonas",
+    9: "UAN",
+    10: "Buzón de voz",
+    99: "Desconocido",
 }
 
 
