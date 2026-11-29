@@ -121,6 +121,11 @@ Consulta únicamente tu propia IP / tu propio número, o datos de terceros con s
 - Versión original: alca bussy
 - Versión mejorada 2.0.0: oqidi3
 
+## Contribuir
+
+¿Quieres ayudar? Lee [CONTRIBUTING.md](CONTRIBUTING.md) y el
+[código de conducta](CODE_OF_CONDUCT.md).
+
 ## Licencia
 
 MIT. Véase `LICENSE`.
