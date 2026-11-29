@@ -9,6 +9,20 @@ Metalook es una herramienta educativa y de auditoría de seguridad que consulta 
 
 > **No identifica a ninguna persona.** No devuelve nombre, dirección exacta, cuentas ni datos privados. La geolocalización de IP es aproximada (ciudad/región) y los datos del teléfono son país, región, operador, tipo de línea y zona horaria.
 
+## Metas
+
+- Que cualquiera pueda entender qué metadatos públicos expone
+  una IP o un número de teléfono, sin saber de redes.
+- Respuestas claras y rápidas, desde el menú o por comandos.
+- Ser seguro por defecto: sin tokens en el código y sin guardar
+  datos personales.
+
+## No es para esto
+
+- No identifica personas ni devuelve datos privados.
+- No es una herramienta para acosar, espiar o exponer a alguien.
+- No sustituye a una auditoría profesional de seguridad.
+
 ## Funcionalidades
 
 - **Información de una IP pública:** ciudad/región aproximada, país, código postal, latitud/longitud, ISP, ASN, hostname y operador móvil, usando ipinfo.io.

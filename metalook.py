@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 oqidi3
+# Licensed under the MIT License. See LICENSE.
 """
 Metalook 2.0.0 — Consulta de metadatos públicos de IP y teléfono.
 
