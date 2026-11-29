@@ -50,6 +50,9 @@ import sys
 __version__ = "2.0.0"
 TOOL_NAME = "METALOOK"
 
+# Tiempo límite (segundos) de las peticiones HTTP a ipinfo.io e ipify.org.
+REQUEST_TIMEOUT = 10
+
 # ---------------------------------------------------------------------------
 # Dependencias opcionales
 # ---------------------------------------------------------------------------
@@ -213,7 +216,7 @@ def search_ip_information(ip_text: str | None = None) -> int:
         response = requests.get(
             f"https://ipinfo.io/{ip}/json",
             params=params,
-            timeout=10,
+            timeout=REQUEST_TIMEOUT,
             headers={"User-Agent": f"{TOOL_NAME}/{__version__}"},
         )
     except requests.RequestException as exc:
@@ -282,7 +285,7 @@ def view_my_ip() -> int:
     try:
         response = requests.get(
             "https://api64.ipify.org?format=json",
-            timeout=10,
+            timeout=REQUEST_TIMEOUT,
             headers={"User-Agent": f"{TOOL_NAME}/{__version__}"},
         )
     except requests.RequestException as exc:
