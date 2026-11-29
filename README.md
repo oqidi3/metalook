@@ -112,6 +112,48 @@ python3 metalook.py --help
 python3 metalook.py --version
 ```
 
+## Ejemplos de salida
+
+Consulta de un teléfono:
+
+```
+$ python3 metalook.py --phone +525512345678
+
+Información del número:
+  Formato E.164:        +525512345678
+  Formato internacional: +52 55 1234 5678
+  Formato nacional:      55 1234 5678
+  País:                  México (MX)
+  Región / ciudad:       Ciudad de México, CDMX
+  Operador:              No disponible
+  Tipo de línea:         Fijo o móvil
+  Código de país:        +52
+  Número nacional:       5512345678
+  Zona horaria:          America/Mexico_City
+```
+
+Consulta de una IP:
+
+```
+$ python3 metalook.py --ip 8.8.8.8
+
+Geolocalización aproximada de la IP:
+  Ciudad:        Mountain View
+  Región:        California
+  País:          US
+  Código postal: 94043
+  Latitud:       37.4056
+  Longitud:      -122.0775
+
+Red / ASN:
+  ISP u operador: AS15169 Google LLC
+  ASN:            No disponible
+  Hostname:       dns.google
+```
+
+Los valores dependen de la IP o del número consultado; estos son
+ejemplos con datos públicos.
+
 ## Uso responsable
 
 Consulta únicamente tu propia IP / tu propio número, o datos de terceros con su autorización expresa. Usar esta herramienta para acosar, intimidar o exponer a alguien es ilegal en muchos países.
