@@ -1,20 +1,30 @@
-# Historial de cambios (Changelog)
+# Changelog
 
-## 2.0.0 — 2026-11-28
+## 3.0.1 — 2026-12-24
 
-- Sin token en el código: el token de ipinfo va solo en la variable
-  de entorno `IPINFO_TOKEN`.
-- Validación real de IP (con `ipaddress`) y de teléfono (con
-  `phonenumbers`, número posible y válido, con `+` obligatorio).
-- Errores corregidos: ya no se rompe si ipinfo no devuelve `loc` o
-  `company`, ni si el teléfono no lleva `+`. Peticiones con tiempo
-  límite (10 s) y errores 401/403, 429 y otros distinguidos.
-- Modo directo por comandos: `--ip`, `--phone`, `--my-ip`,
-  `--no-color` y `--version`, además del menú interactivo.
-- Banner nuevo y colores seguros con `colorama` y `--no-color`.
-- Salida limpia y `Ctrl+C` controlado.
+- README actualizado con todas las funciones de la herramienta y la estructura del proyecto.
+- Versión publicada en GitHub.
 
-## 1.0.0 — versión original (por alca bussy)
+## 3.0.0 — 2026-12-24
 
-- Primera versión (doxmenu): consulta de IP con ipinfo y de
-  teléfono con phonenumbers desde un menú interactivo.
+Reescritura completa desde cero.
+
+### Añadido
+- Paquete modular (`metalook/`)
+- Fallback ip-api.com si ipinfo falla
+- Export JSON / CSV / Markdown
+- Modo lote `--ips-file`
+- `--my-ip --lookup` para metadatos de tu propia IP
+- Tests básicos
+- `pyproject.toml` y entry point `metalook`
+
+### Mantenido
+- Licencia MIT
+- Solo IPs públicas
+- Solo metadatos de teléfono (sin identificación de persona)
+- Token ipinfo solo por variable de entorno
+- Menú interactivo + CLI
+
+## 2.0.0
+
+Versión anterior del repositorio.
